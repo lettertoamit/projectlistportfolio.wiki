@@ -2,10 +2,7 @@ Welcome to the projectlistportfolio wiki!
 
 my project lists (PHP and jQuery is by default for all projects until specified  with unbuntu linux 16.04  )
 
-Cryptocurrency : http://tgpool.com/
-http://miningpoolhub.co.kr/
-http://talentmingpool.com/
-http://talentmingpool.com:8080/  (under development)
+Cryptocurrency : 
 
  .Net Projects : 
 http://sweetness18.azurewebsites.net/  ( .Net Projects + Angular )
