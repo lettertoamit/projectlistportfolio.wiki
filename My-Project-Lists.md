@@ -9,7 +9,7 @@ hidden 4 projects
 http://sweetness18.azurewebsites.net/  ( .Net Projects + Angular )
 
 Nodejs Projects : 
-http://talentmingpool.com/  (although nomp is prebuilt we have done some changes  )
+ hidden  (although nomp is prebuilt we have done some changes  )
 
 Laravel Projects : 
 https://jumpnotes.com/en   ( Worked in Google Cloud + PHP full configurations )
